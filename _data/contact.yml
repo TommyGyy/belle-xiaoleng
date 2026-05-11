@@ -1,0 +1,11 @@
+- type: github
+  icon: fab fa-github
+  url: "https://github.com/TommyGyy"
+
+- type: email
+  icon: fas fa-envelope
+  url: "mailto:gyy616@vip.qq.com"
+
+- type: rss
+  icon: fas fa-rss
+  noblank: true
